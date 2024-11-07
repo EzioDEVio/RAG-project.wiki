@@ -1,7 +1,4 @@
-Welcome to the RAG-project wiki!
-To enhance your RAG-project wiki, you could add structured sections that guide users through understanding and using the project effectively. Here’s a suggested structure for your wiki:
 
----
 
 ### **Welcome to the EzioDevIo RAG-Project Wiki!**
 
