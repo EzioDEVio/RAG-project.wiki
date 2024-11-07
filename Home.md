@@ -51,4 +51,3 @@ This wiki provides all the resources you need to get started with the RAG-projec
 
 ---
 
-By organizing your wiki this way, you provide a comprehensive guide for users and contributors, making it easier for others to understand, use, and contribute to your project.
